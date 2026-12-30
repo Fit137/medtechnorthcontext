@@ -1,10 +1,20 @@
 # Handoff — Current State
 
-**Last updated:** 2026-08-22
+**Last updated:** 2026-12-30
 
 ---
 
 ## Where things stand
+
+**Corrected 30 December 2026, by Ali. This wins over everything older in this repo.**
+
+- **Four events were hosted in 2026:** two for Miro, with Ali as a Miro **brand ambassador**, and two under **MedTech North**.
+- **Convening as a service is not proven yet.** A room built to one paying company's brief, in the format Ali wants to sell, has not been run. The goal for early 2027 is that proof of concept, with a return the client can see.
+- **Terms Ali will accept for the first one:** the client pays the logistics (venue, travel, outreach tools), and Ali is paid only for qualified decision makers who show up. Ali never pays out of pocket.
+
+Still missing: date, attendance and composition for three of the four events, and whether Miro paid a fee or this ran under the ambassador programme. Until that is known, do not describe Miro as a paying convening client.
+
+The entries below were written before this correction.
 
 **Corrected 2 August 2026.** The previous entry said one room had been held and nothing had been sold. Both were understated.
 
@@ -38,7 +48,7 @@ The strategic question was resolved in late July: the room that actually assembl
 | Investor deck | Slide content, design instructions, ROI calculator HTML |
 | First event | Held 29 July 2026, 16 attendees |
 | Second event | Held. Steered toward healthcare. **Details not yet logged. Needs an event file** |
-| Convening as a service | **Proven and commissioned.** Miro engaged the founder for both rooms |
+| Convening as a service | **Not proven yet.** Corrected 30 December 2026: the Miro events were hosted as a brand ambassador. The first room to one company's brief is still to come |
 | Testimonials | **Four public, attributable LinkedIn testimonials exist.** Written permission to quote not yet requested |
 | Miro boards | Business model board, event presentation board |
 

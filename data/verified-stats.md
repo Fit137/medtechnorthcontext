@@ -75,7 +75,7 @@
 |---|---|
 | A fixed seat count ("40 seats") | The first room held 16. Use "small rooms" |
 | Member counts | None exist |
-| Attendee totals across events | Two events have happened. Neither total is large |
+| Attendee totals across events | Four events have happened, one is logged. No total is large |
 | Live-looking counters | Nothing to count |
 
 ## Changed status, 2 August 2026
@@ -84,7 +84,22 @@
 |---|---|---|
 | **Testimonials** | "None consented" | **Four public, attributable LinkedIn testimonials exist**, posted unprompted under their authors' own names. Usable in **private** material once permission to quote is requested as a courtesy. Publishing them on the site is a separate decision that rule 3 in `CLAUDE.md` currently forbids, and reversing that needs its own ADR |
 | **Client names** | "None signed" | **Miro commissioned both rooms** and endorsed the output publicly. Nameable in private material **only once written permission is held**. Never on the site |
-| **Number of events** | One | **Two** |
+| **Number of events** | One | **Four in 2026**, corrected by Ali on 30 December 2026: two for Miro as a brand ambassador, two under MedTech North. Three still need an event file |
 | **Physician attendance** | "Zero MDs" | **Zero have attended. Three accepted for room 002 and no-showed on the day.** That is a show-rate problem, not an acquisition problem, and the two have different fixes. Never claim physicians attend |
 | **~70% positive outreach reply rate** | Not listed | Self-reported across both rooms. **Anecdote grade until reconstructed from send records.** Do not put it in front of a buyer until it is an auditable table |
 | Any figure appearing in an earlier site draft not on this list | Two map figures (1,219+ and 4,874+) appeared in a draft and are unsourced |
+
+---
+
+## Calgary and Alberta, 2027 (added 30 December 2026)
+
+For the private Calgary brief in `assets/outreach/calgary-brief/`. Read through search results, not on the pages themselves. **Open each page before using one of these in public.**
+
+| Figure | Source | Status |
+|---|---|---|
+| CMA Health Summit, 8 and 9 April 2027, BMO Centre, Calgary | [CMA](https://www.cma.ca/get-involved/events/health-summit-2027) | ✅ |
+| Digital Health Canada and ANHIX Alberta conference, 2 February 2027, Hotel Arts, Calgary | [Digital Health Canada](https://digitalhealthcanada.com/organizer/anhix/) | ⚠️ Confirm the date |
+| Infoway Partnership Conference, 15 to 17 November 2027, Calgary | [Infoway](https://www.infoway-inforoute.ca/en/featured-initiatives/partnership-conference) | ✅ |
+| Seven primary care corporations in Alberta, one for Calgary, expected to be operational in spring 2027 | [EverythingGP](https://everythinggp.com/2026/07/17/govt-of-alberta-to-create-seven-primary-care-corporations/) | ✅ |
+| Alberta Health Information Act amendments in force 22 June and 2 July 2026 | [OIPC Alberta](https://oipc.ab.ca/legislation/hia/) | ⚠️ Check the wording with a lawyer |
+| Alberta clinics submit a privacy impact assessment before using an AI scribe | [CPSA](https://cpsa.ca/news/ai-scribes-in-your-practice-ensuring-patient-privacy/) | ✅ For scribes. Vendors say it covers AI phone tools too |

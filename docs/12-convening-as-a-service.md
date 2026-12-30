@@ -8,6 +8,8 @@ Two product lines that sit above per-event sponsorship, both aimed at buyers who
 
 ## The record correction that makes both of these sellable
 
+> **Corrected 30 December 2026, by Ali.** The Miro events were hosted as a Miro brand ambassador, and two more events ran under MedTech North. A room built to one paying company's brief has not been run yet, so do not present this product as already delivered. See `HANDOFF.md`.
+
 `HANDOFF.md` said one room had been held and nothing had been sold. Both statements were understated.
 
 **Two rooms have been held, and Miro co-hosted and paid for both.** They are the first two of a recurring monthly series. Room 001 was go-to-market themed rather than healthcare. Room 002 was the patient journey map, steered toward healthcare. Miro's own brand account responded publicly and positively to the output. Attendees posted public, unsolicited, attributable testimonials on LinkedIn, including a professor at McMaster University, two named founders and a pharmacy assistant.

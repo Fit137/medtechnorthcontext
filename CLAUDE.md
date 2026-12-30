@@ -6,7 +6,7 @@ You are working on **MedTech North**, a curated network for Canadian health inno
 
 ## The project in six lines
 
-Canada is the 8th largest medical device market in the world and a new device still takes over a year to reach a Canadian patient. That is a proximity problem, not an invention problem. MedTech North convenes four groups in small invitation-only rooms so the right people meet early enough for it to matter. Rooms are ticketed. Clinicians and researchers sit free only when a paying co-host has funded their seats. Founders join by application. Corporates pay for structured access to insight and input, privately, never on the website. Two rooms have been held, both commissioned by Miro.
+Canada is the 8th largest medical device market in the world and a new device still takes over a year to reach a Canadian patient. That is a proximity problem, not an invention problem. MedTech North convenes four groups in small invitation-only rooms so the right people meet early enough for it to matter. Rooms are ticketed. Clinicians and researchers sit free only when a paying co-host has funded their seats. Founders join by application. Corporates pay for structured access to insight and input, privately, never on the website. Four events were hosted in 2026: two for Miro, with Ali as a Miro brand ambassador, and two under MedTech North. A room built to one paying company's brief has not been run yet.
 
 ---
 
@@ -19,7 +19,7 @@ Every seat has a price and the only question is who pays it. By default everyone
 Sponsor, sponsorship, partner tier, anchor, category-exclusive, exhibitor, underwriter, booth, media rights, lead access. None of these appear on the website, in social content, in event material, or in anything a member reads. Monetisation lives in private documents shared on calls.
 
 ### 3. No claims of a track record
-Two rooms have happened, the first with 16 people. Never write or imply member counts, attendee totals, past-event galleries, logos, endorsements, or live-looking counters. Public testimonials and a client name now exist and are usable in **private** material once permission is held. Neither goes on the site without its own ADR. See `data/verified-stats.md`.
+Four events have happened, one of them logged with 16 people. Never write or imply member counts, attendee totals, past-event galleries, logos, endorsements, or live-looking counters. Public testimonials and a client name now exist and are usable in **private** material once permission is held. Neither goes on the site without its own ADR. See `data/verified-stats.md`.
 
 ### 4. Every figure must trace to `data/verified-stats.md`
 No exceptions. If a number is not on that list, it does not ship. Note which figures carry age warnings.
