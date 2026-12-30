@@ -1,10 +1,10 @@
-# Calgary clinic room brief
+# Calgary: two things for one prospect
 
-> **INTERNAL note. The PDF is the only thing that leaves this folder.**
+> **INTERNAL note. Only the two PDFs leave this folder.**
 
-A two-page gift for one prospect, exploring a Calgary event in 2027. Send it **after** the first call, never before, and only show it during the call if they ask what a room could look like.
+1. **`calgary-clinic-groups.pdf`, one page.** Nine clinic groups around Calgary and where to start. This is the free gift, sent the same day as the first call, so the contact can bring it to their team.
+2. **`calgary-brief.pdf`, two pages.** What a room could look like. Keep it for the second call, with the person who decides. Show it earlier only if they ask.
 
-- `calgary-brief.pdf`: the file to send
-- `calgary-brief.html`: the source. Print it to Letter to rebuild the PDF
+The `.html` files are the sources. Print them to Letter to rebuild the PDFs.
 
-It leaves out price, outreach method and guest names on purpose. That is the paid part. Figures trace to the Calgary section of `data/verified-stats.md`.
+Both leave out price, outreach method and guest names on purpose. That is the paid part. Figures trace to the Calgary section of `data/verified-stats.md`.

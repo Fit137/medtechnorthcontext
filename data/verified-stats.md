@@ -103,3 +103,20 @@ For the private Calgary brief in `assets/outreach/calgary-brief/`. Read through 
 | Seven primary care corporations in Alberta, one for Calgary, expected to be operational in spring 2027 | [EverythingGP](https://everythinggp.com/2026/07/17/govt-of-alberta-to-create-seven-primary-care-corporations/) | ✅ |
 | Alberta Health Information Act amendments in force 22 June and 2 July 2026 | [OIPC Alberta](https://oipc.ab.ca/legislation/hia/) | ⚠️ Check the wording with a lawyer |
 | Alberta clinics submit a privacy impact assessment before using an AI scribe | [CPSA](https://cpsa.ca/news/ai-scribes-in-your-practice-ensuring-patient-privacy/) | ✅ For scribes. Vendors say it covers AI phone tools too |
+
+### Clinic groups in and around Calgary
+
+Read through search results on 30 December 2026, not from the full pages. Recheck each count before quoting it alone.
+
+| Group | Locations | Source | Status |
+|---|---|---|---|
+| Optimum Wellness Centres | 17 | optimumwellnesscentres.com | ⚠️ Directories say 15 to 24 |
+| Mayfair Diagnostics | 14 | radiology.ca | ⚠️ Its own pages say 14 or 15, lower one used |
+| Pinnacle Medical Centres | 11 | pinnaclemedicalcentres.com | ⚠️ Page is over a year old |
+| Innocare Health | 10 | innocarehealth.ca | ⚠️ One site carries another brand name |
+| Revital Health | 8 | revitalhealth.ca | ⚠️ A page footer names two more |
+| Caring Hands Physiotherapy | 3 | caringhandsphysio.com | ⚠️ |
+| Oasis Professional Centres | 3 | oasismedicalclinic.ca | ⚠️ Directories list more |
+| Care Medical Clinics | 2 | caremedicalclinics.ca | ⚠️ |
+| Anchor Health | 2 | anchormed.ca | ⚠️ |
+| **Total** | **at least 70** | | |

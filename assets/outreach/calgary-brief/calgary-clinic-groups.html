@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Calgary clinic groups, one page</title>
+<meta name="viewport" content="width=device-width">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Inter:wght@400;500;600&display=block" rel="stylesheet">
+<style>
+@page{size:Letter;margin:0}
+*{box-sizing:border-box}
+body{margin:0;color:#16191d;background:#fff;font:400 13px/1.45 Inter,Arial,sans-serif;font-variant-numeric:tabular-nums}
+.page{width:8.5in;height:11in;padding:.5in .7in .4in;display:flex;flex-direction:column}
+h1,h2,.n{font-family:"DM Sans",Arial,sans-serif;font-weight:500;letter-spacing:-.01em;margin:0}
+h1{font-size:33px;line-height:1.08;max-width:17em}
+h2{font-size:19px;line-height:1.25;margin:0 0 8px}
+p{margin:0}
+.top{display:flex;justify-content:space-between;font-size:12px;color:#49515c;margin-bottom:18px}
+.lead{font-size:15.5px;line-height:1.5;margin:10px 0 14px;max-width:62ch}
+.g{border-top:2px solid #16191d;margin-bottom:16px}
+.g>div{display:grid;grid-template-columns:2.05in 1.5in 1fr;gap:16px;padding:7px 0;border-bottom:1px solid #c9ced3;align-items:center}
+.g b{font-weight:600;font-size:14px;line-height:1.25;display:block}
+.g b+span{color:#49515c;font-size:12px}
+.m{display:grid;grid-template-columns:30px 1fr;gap:8px;align-items:center}
+.m .n{font-size:21px;text-align:right}
+.m i{display:block;height:14px;background:#16191d}
+.have .m i{background:#c41230}
+.start{background:#b9cedd;padding:15px 18px;margin-bottom:16px}
+.start ol{margin:0;padding-left:19px}.start li{margin-bottom:5px}.start li:last-child{margin:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.src{font-size:10.5px;line-height:1.45;color:#49515c;margin-top:auto;padding-top:10px}
+.src a{color:inherit}
+</style></head><body><section class="page">
+<div class="top"><div>Calgary and area, December 2026</div><div>For Aarif Senthil, TalkToMedi</div></div>
+<h1>Nine clinic groups run at least 70 locations around Calgary</h1>
+<p class="lead">Nine conversations could reach all of them. One group is already a TalkToMedi customer, shown in red. The bars show how many locations each one lists.</p>
+<div class="g" id="g"></div>
+<div class="start"><h2>Where I would start</h2><ol>
+<li><b>Optimum.</b> They know the product. Ask what changed at the front desk, and which other clinic owner they would introduce.</li>
+<li><b>Pinnacle.</b> The largest family medicine group on this page, and patients contact each clinic directly.</li>
+<li><b>Innocare.</b> The office address is in Burlington, Ontario, so the first meeting may not need a flight.</li></ol></div>
+<div class="two">
+<div><h2>A good first question</h2><p>"On a Monday morning, how many calls does your front desk miss?" If they don't know, you have a reason to talk again.</p></div>
+<div><h2>What this page can't tell you</h2><p>Call volumes, which record system each group runs, and who signs. Those take a conversation.</p></div>
+</div>
+<p class="src">Location counts come from each group's own website, read through search results on December 30, 2026. Sites change and some pages are old, so check before you quote one. Mayfair's pages say 14 or 15, and the lower number is used. Links: <a href="https://optimumwellnesscentres.com/our-team/">Optimum</a>, <a href="https://www.radiology.ca/">Mayfair</a>, <a href="https://www.pinnaclemedicalcentres.com/clinics/">Pinnacle</a>, <a href="https://innocarehealth.ca/calgary-ab/">Innocare</a>, <a href="https://revitalhealth.ca/physiotherapy-calgary/">Revital</a>, <a href="https://www.caringhandsphysio.com/">Caring Hands</a>, <a href="https://www.oasismedicalclinic.ca/">Oasis</a>, <a href="https://www.caremedicalclinics.ca/">Care Medical</a>, <a href="https://www.anchormed.ca/">Anchor Health</a>, <a href="https://www.talktomedi.com/customers">TalkToMedi customers</a>. Put together by Ali Elshanawi, MedTech North.</p>
+</section>
+<script>
+const g=[["Optimum Wellness Centres","Physiotherapy, chiropractic",17,"Already on your customer page. Sites reach High River and Strathmore."],
+["Mayfair Diagnostics","Medical imaging",14,"Most bookings go through one contact centre, so one conversation covers every site."],
+["Pinnacle Medical Centres","Family medicine",11,"Seven in Calgary. Patients can also book online, through the Pomelo portal."],
+["Innocare Health","Physiotherapy, massage",10,"Also lists clinics in Edmonton, Ontario and Newfoundland."],
+["Revital Health","Physiotherapy, chiropractic",8,"Six in Calgary, plus Chestermere and Airdrie."],
+["Caring Hands","Physiotherapy",3,"Each location lists its own phone number."],
+["Oasis Professional Centres","Family and walk-in",3,"Three on its own site, more in directories."],
+["Care Medical Clinics","Family medicine",2,"About ten doctors behind one phone number."],
+["Anchor Health","Family and walk-in",2,"Copperfield and Legacy, both in the southeast."]];
+document.getElementById('g').innerHTML=g.map(([a,b,n,t],i)=>`<div class="${i?'':'have'}"><div><b>${a}</b><span>${b}</span></div><div class="m"><span class="n">${n}</span><i style="width:${n/17*100}%"></i></div><p>${t}</p></div>`).join('');
+window.total=g.reduce((s,x)=>s+x[2],0);
+</script></body></html>
